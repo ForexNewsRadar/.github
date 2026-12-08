@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://forexnewsradar.com">
-    <img src="https://raw.githubusercontent.com/ForexNewsRadar/forexnewsradar-mcp/main/docs/assets/banner-hero.png" alt="ForexNewsRadar: 18-Pair FX & Gold Macro Radar and Prop-Firm VETO Shield" width="100%" />
+    <img src="https://raw.githubusercontent.com/ForexNewsRadar/forexnewsradar-mcp/main/docs/assets/banner-hero.png" alt="ForexNewsRadar: Post-News BUY/SELL Direction Predictions & Whipsaw VETO for 18 FX & Gold Pairs" width="100%" />
   </a>
 
   <br />
@@ -9,21 +9,22 @@
   <h1>ForexNewsRadar</h1>
 
   <p>
-    <strong>Institutional 18-Pair FX &amp; Metals Macro Surprise Radar, T-5m Prop-Firm VETO Shield,<br />
-    Zero-DLL MetaTrader 5 SDK &amp; Official Remote MCP Server</strong>
+    <strong>Post-News <code>BUY</code> / <code>SELL</code> Direction Predictions &amp; Whipsaw <code>VETO</code> Engine Across 18 FX &amp; Gold Pairs<br />
+    with Built-In <code>T-5m</code> Prop-Firm Shield, Zero-DLL MT5 SDK &amp; Official Remote MCP Server</strong>
   </p>
 
   <p>
-    <a href="https://forexnewsradar.com"><img src="https://img.shields.io/badge/Terminal-forexnewsradar.com-0F172A?style=flat-square&logo=cloudflare&logoColor=F59E0B" alt="Live Terminal" /></a>
-    <a href="https://registry.modelcontextprotocol.io/?q=com.forexnewsradar"><img src="https://img.shields.io/badge/MCP_Registry-com.forexnewsradar%2Fmcp-111827?style=flat-square&logo=modelcontextprotocol&logoColor=10B981" alt="Official MCP Registry" /></a>
-    <a href="https://forexnewsradar.com/?mcp=1"><img src="https://img.shields.io/badge/MCP-2026--07--28_HTTP-111827?style=flat-square&logoColor=38BDF8" alt="MCP 2026-07-28" /></a>
-    <a href="https://forexnewsradar.com/guides"><img src="https://img.shields.io/badge/Academy-Video_Guides-111827?style=flat-square&logo=youtube&logoColor=EF4444" alt="Video Academy" /></a>
+    <a href="https://forexnewsradar.com/trial"><img src="https://img.shields.io/badge/7--Day_Free_Trial-All_18_Pairs_%C2%B7_No_Card-C2994A?style=flat-square&logoColor=1D1B17" alt="7-Day Free Trial" /></a>
+    <a href="https://forexnewsradar.com"><img src="https://img.shields.io/badge/Live_Terminal-forexnewsradar.com-1D1B17?style=flat-square&logo=cloudflare&logoColor=C2994A" alt="Live Terminal" /></a>
+    <a href="https://registry.modelcontextprotocol.io/?q=com.forexnewsradar"><img src="https://img.shields.io/badge/MCP_Registry-com.forexnewsradar%2Fmcp-1D1B17?style=flat-square&logo=modelcontextprotocol&logoColor=1F6B43" alt="Official MCP Registry" /></a>
+    <a href="https://forexnewsradar.com/guides"><img src="https://img.shields.io/badge/Academy-Video_Guides-1D1B17?style=flat-square&logo=youtube&logoColor=C2994A" alt="Video Academy" /></a>
   </p>
 
   <p>
-    <a href="https://forexnewsradar.com">Web Terminal</a> &nbsp;&bull;&nbsp;
+    <a href="https://forexnewsradar.com">Live Terminal</a> &nbsp;&bull;&nbsp;
+    <a href="https://forexnewsradar.com/trial">7-Day Free Trial (No Card)</a> &nbsp;&bull;&nbsp;
     <a href="https://forexnewsradar.com/?mcp=1">Remote MCP</a> &nbsp;&bull;&nbsp;
-    <a href="https://github.com/ForexNewsRadar/forexnewsradar-mcp">MT5 PropShield SDK</a> &nbsp;&bull;&nbsp;
+    <a href="https://github.com/ForexNewsRadar/forexnewsradar-mcp">MT5 SDK &amp; MCP Bridge</a> &nbsp;&bull;&nbsp;
     <a href="https://forexnewsradar.com/solutions">Playbooks</a> &nbsp;&bull;&nbsp;
     <a href="https://forexnewsradar.com/openapi.json">OpenAPI 3.1</a> &nbsp;&bull;&nbsp;
     <a href="https://forexnewsradar.com/llms.txt">llms.txt</a>
@@ -32,19 +33,11 @@
 
 ---
 
-### Dual-UX Architecture: Human Desk + MT5 Bots + AI Agents
+### Post-Release Quant Predictions + Whipsaw VETO (Human Desk, MT5 & AI Agents)
 
-ForexNewsRadar delivers deterministic macro-news risk telemetry on Cloudflare Edge across **Tokyo, London, and New York** sessions (`18` FX majors, JPY crosses, Gold `XAUUSD`, and Silver `XAGUSD`). Every surface reads the exact same live engine: **EUR/USD is live and free permanently**, while one stateless Bearer token (`FNR_API_KEY`) unlocks all 18 pairs across Web, MT5, REST API, and Remote MCP.
+**[ForexNewsRadar](https://forexnewsradar.com)** evaluates unrevised first-print macro releases and post-print market microstructure using per-pair Gradient-Boosted Decision Tree (GBM) models across **Tokyo, London, and New York** sessions (**18** FX majors, JPY crosses, Gold `XAUUSD`, and Silver `XAGUSD`). Instead of raw headline feeds, every surface outputs structured **post-news directional bias (`BUY` / `SELL` / `NEUTRAL`)** for 15–60m+ macro drift alongside **4 post-release `VETO` shields** (`Whipsaw`, `Collision`, `Foreign Noise`, `Toxic Window`) and a built-in `T-5m` prop-firm news blackout bonus.
 
-<p align="center">
-  <a href="https://forexnewsradar.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ForexNewsRadar/forexnewsradar-mcp/main/docs/assets/terminal-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ForexNewsRadar/forexnewsradar-mcp/main/docs/assets/terminal-light.png" />
-      <img src="https://raw.githubusercontent.com/ForexNewsRadar/forexnewsradar-mcp/main/docs/assets/terminal-dark.png" alt="ForexNewsRadar Dual-Theme Terminal & 4-Guard Prop-Firm Shield" width="100%" />
-    </picture>
-  </a>
-</p>
+**EUR/USD is live and free permanently (zero API key)**, and you can test all 18 pairs—including Gold (`XAUUSD`), Silver (`XAGUSD`), and JPY crosses—with a **[7-Day Free Trial (email only, no card)](https://forexnewsradar.com/trial)**.
 
 ---
 
@@ -52,12 +45,13 @@ ForexNewsRadar delivers deterministic macro-news risk telemetry on Cloudflare Ed
 
 | Surface | Entry Point | Purpose |
 | :--- | :--- | :--- |
-| **Web Terminal** | [`forexnewsradar.com`](https://forexnewsradar.com) | Dark & Daylight Desk, `T-5m` timers, `σ` scoring & closed ECN log |
-| **Remote MCP** | [`/?mcp=1`](https://forexnewsradar.com/?mcp=1) · [`Registry`](https://registry.modelcontextprotocol.io/?q=com.forexnewsradar) | Streamable HTTP (`POST /mcp`) for Claude Code, Cursor, Codex, Grok & MT5 |
-| **MT5 SDK** | [`forexnewsradar-mcp`](https://github.com/ForexNewsRadar/forexnewsradar-mcp) | Zero-DLL `PropShield.mq5`, `ForexNewsRadar.mqh`, RAM bus & `.ex5` guard |
-| **REST & Specs** | [`/openapi.json`](https://forexnewsradar.com/openapi.json) · [`/llms.txt`](https://forexnewsradar.com/llms.txt) | 250B `?compact=1` JSON for `WebRequest()`, Python & agents (`EURUSD` free) |
-| **Playbooks** | [`/solutions`](https://forexnewsradar.com/solutions) | Guides for [Prop News Rules](https://forexnewsradar.com/solutions/prop-firm-news-rule-mt5-ea), [Calendar Fix](https://forexnewsradar.com/solutions/mqlcalendarvalue-disabled-prop-firm-fix), [`.ex5` Sweeps](https://forexnewsradar.com/solutions/delete-pending-orders-before-news-mt5) & [MCP](https://forexnewsradar.com/solutions/forex-gold-macro-news-mcp-server) |
-| **Video Academy** | [`/guides`](https://forexnewsradar.com/guides) · [`YouTube`](https://www.youtube.com/@ForexNewsRadar) | 1080p technical walkthroughs on VETO shields, MT5 & MCP setup |
+| **Live Web Terminal** | [`forexnewsradar.com`](https://forexnewsradar.com) | Live `BUY` / `SELL` macro drift verdicts, `VETO` shields, `EUR/USD` free forever |
+| **7-Day Free Trial** | [`forexnewsradar.com/trial`](https://forexnewsradar.com/trial) | Full 18-pair access (`XAUUSD`, `XAGUSD`, Majors & Crosses) · Email only · No card |
+| **Remote MCP Server** | [`/?mcp=1`](https://forexnewsradar.com/?mcp=1) · [`Registry`](https://registry.modelcontextprotocol.io/?q=com.forexnewsradar) | Streamable HTTP (`POST /mcp`) for Claude Code, Cursor, Codex, ChatGPT & native MT5 |
+| **Zero-DLL MT5 SDK** | [`forexnewsradar-mcp`](https://github.com/ForexNewsRadar/forexnewsradar-mcp) | `ForexNewsRadar.mqh` (`FNR_GetBias`, `FNR_IsPropSafe`), `PropShield.mq5` & Stdio MCP bridge |
+| **REST & Agent Specs** | [`/openapi.json`](https://forexnewsradar.com/openapi.json) · [`/llms.txt`](https://forexnewsradar.com/llms.txt) | 250B `?compact=1` JSON (`240 req/min`) for MQL5 `WebRequest()`, Python & agents |
+| **Engineering Playbooks** | [`/solutions`](https://forexnewsradar.com/solutions) | [Gold CPI/NFP Signal API](https://forexnewsradar.com/solutions/xauusd-gold-cpi-nfp-news-api) · [Macro Drift API](https://forexnewsradar.com/solutions/forex-gold-macro-drift-api) · [Prop News Rules](https://forexnewsradar.com/solutions/prop-firm-news-rule-mt5-ea) · [MCP Guide](https://forexnewsradar.com/solutions/forex-gold-macro-news-mcp-server) |
+| **Video Academy** | [`/guides`](https://forexnewsradar.com/guides) · [`YouTube`](https://www.youtube.com/@ForexNewsRadar) | 1080p technical walkthroughs on post-news direction, `VETO` shields, MT5 & MCP setup |
 
 ---
 
@@ -74,11 +68,11 @@ ForexNewsRadar delivers deterministic macro-news risk telemetry on Cloudflare Ed
 ### Connect & Follow
 
 <p align="left">
-  <a href="https://forexnewsradar.com"><img src="https://img.shields.io/badge/Website-forexnewsradar.com-111827?style=flat-square&logo=googlechrome&logoColor=F59E0B" alt="Website" /></a>
-  <a href="https://x.com/ForexNewsRadarX"><img src="https://img.shields.io/badge/Follow-@ForexNewsRadarX-111827?style=flat-square&logo=x&logoColor=FFFFFF" alt="X" /></a>
-  <a href="https://www.youtube.com/@ForexNewsRadar"><img src="https://img.shields.io/badge/YouTube-@ForexNewsRadar-111827?style=flat-square&logo=youtube&logoColor=EF4444" alt="YouTube" /></a>
-  <a href="https://dev.to/forexnewsradar"><img src="https://img.shields.io/badge/DEV.to-@forexnewsradar-111827?style=flat-square&logo=devdotto&logoColor=FFFFFF" alt="Dev.to" /></a>
-  <a href="https://reddit.com/r/ForexNewsRadar"><img src="https://img.shields.io/badge/Reddit-r%2FForexNewsRadar-111827?style=flat-square&logo=reddit&logoColor=FF4500" alt="Reddit" /></a>
-  <a href="https://www.mql5.com/en/users/forexnewsradar"><img src="https://img.shields.io/badge/MQL5-forexnewsradar-111827?style=flat-square&logoColor=38BDF8" alt="MQL5" /></a>
-  <a href="https://forexnewsradar.com/partners"><img src="https://img.shields.io/badge/Partners-35%25--50%25_Portal-111827?style=flat-square&logoColor=10B981" alt="Partner Program" /></a>
+  <a href="https://forexnewsradar.com"><img src="https://img.shields.io/badge/Website-forexnewsradar.com-1D1B17?style=flat-square&logo=googlechrome&logoColor=C2994A" alt="Website" /></a>
+  <a href="https://forexnewsradar.com/trial"><img src="https://img.shields.io/badge/Free_Trial-7_Days_%C2%B7_No_Card-1F6B43?style=flat-square&logoColor=FFFFFF" alt="7-Day Free Trial" /></a>
+  <a href="https://x.com/ForexNewsRadarX"><img src="https://img.shields.io/badge/Follow-@ForexNewsRadarX-1D1B17?style=flat-square&logo=x&logoColor=FFFFFF" alt="X" /></a>
+  <a href="https://www.youtube.com/@ForexNewsRadar"><img src="https://img.shields.io/badge/YouTube-@ForexNewsRadar-1D1B17?style=flat-square&logo=youtube&logoColor=C2994A" alt="YouTube" /></a>
+  <a href="https://dev.to/forexnewsradar"><img src="https://img.shields.io/badge/DEV.to-@forexnewsradar-1D1B17?style=flat-square&logo=devdotto&logoColor=FFFFFF" alt="Dev.to" /></a>
+  <a href="https://reddit.com/r/ForexNewsRadar"><img src="https://img.shields.io/badge/Reddit-r%2FForexNewsRadar-1D1B17?style=flat-square&logo=reddit&logoColor=C2994A" alt="Reddit" /></a>
+  <a href="https://forexnewsradar.com/partners"><img src="https://img.shields.io/badge/Partners-35%25--50%25_Portal-1D1B17?style=flat-square&logoColor=1F6B43" alt="Partner Program" /></a>
 </p>
